@@ -1,6 +1,6 @@
 ﻿import {Montserrat, Inter} from "next/font/google";
 import { Nunito_Sans } from "next/font/google";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 import BackToTop from "../components/navigation/BackToTop";
@@ -41,6 +41,14 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
 };
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#070D0B",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -53,9 +61,6 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${montserrat.variable} ${nunito.variable} ${inter.variable}`}
     >
-      <head>
-        <meta name="theme-color" content="#070D0B" />
-      </head>
       <body className={`${montserrat.variable} ${nunito.variable} ${inter.variable}`}>
         <Script
           id="burrito-theme-bootstrap"

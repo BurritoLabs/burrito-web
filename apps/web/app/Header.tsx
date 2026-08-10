@@ -83,12 +83,15 @@ export default function Header() {
     <>
       <header
         aria-label="Site header"
+        className="siteHeader"
         style={{
           position: "fixed",
           top: 0,
           left: 0,
           right: 0,
-          height: H,
+          height: `calc(${H}px + env(safe-area-inset-top, 0px))`,
+          paddingTop: "env(safe-area-inset-top, 0px)",
+          boxSizing: "border-box",
           zIndex: 9999,
 
           transform: headerVisible ? "translateY(0)" : "translateY(-100%)",

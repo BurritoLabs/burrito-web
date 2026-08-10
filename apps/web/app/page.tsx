@@ -16,7 +16,7 @@ export default function Page() {
   return (
     <main id="home" className="pageAtmosphere">
       <Header />
-      <div data-header-spacer="1" style={{ height: 57 }} aria-hidden="true" />
+      <div data-header-spacer="1" className="siteHeaderSpacer" aria-hidden="true" />
 
       {/* HERO */}
       <section className="hero">
