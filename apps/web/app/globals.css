@@ -1090,10 +1090,12 @@ h2, h3{
     gap:4px;
     cursor:pointer;
   }
-  .navMenuButton span{
-    width:16px;
-    height:1px;
-    background:currentColor;
+  .navMenuIcon{
+    display:block;
+    width:24px;
+    height:24px;
+    fill:currentColor;
+    flex:0 0 24px;
   }
   .navMenuButton:hover{
     color: var(--bui-color-text);
