@@ -15,7 +15,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@burritolabs/ui": "github:BurritoLabs/burrito-design-system#2a92bfc0e88044884fd986b7521b4a3296605c47",
+    "@burritolabs/ui": "github:BurritoLabs/burrito-design-system#39e3914427310ab1c8412620b58b8512550cc165",
     "next": "^15.5.22",
     "react": "19.2.3",
     "react-dom": "19.2.3"
