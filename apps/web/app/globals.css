@@ -56,9 +56,7 @@ a{
 .header1400{
   box-sizing:border-box;
   width:100%;
-  max-width:1400px;
-  margin:0 auto;
-  padding:0 16px;
+  padding:0 calc(16px + env(safe-area-inset-right, 0px)) 0 calc(16px + env(safe-area-inset-left, 0px));
 }
 .headerBrandLink{
   display:inline-flex;
@@ -1057,7 +1055,7 @@ h2, h3{
 
 @media (max-width:900px){
   .header1400{
-    padding:0 16px;
+    padding:0 calc(16px + env(safe-area-inset-right, 0px)) 0 calc(16px + env(safe-area-inset-left, 0px));
   }
   .headerBar{
     display:flex;
