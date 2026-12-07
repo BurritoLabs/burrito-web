@@ -395,6 +395,10 @@
   transform: scale(1.01);
 }
 
+.studioSection {
+  scroll-margin-top: 56px;
+}
+
 .closingBand {
   display: flex;
   align-items: center;

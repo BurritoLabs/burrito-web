@@ -11,6 +11,10 @@ export const metadata = createPageMetadata({
   path: "/ecosystem",
 });
 
+const STUDIO_URL = "https://studio.burrito.money/";
+const STUDIO_EXAMPLE_URL =
+  "https://studio.burrito.money/site/0a230580964448edbaaf99e9d342d958";
+
 const PRODUCTS = [
   {
     name: "Burrito App",
@@ -113,6 +117,36 @@ export default function EcosystemPage() {
               <span>Burrito Finder</span>
               <span>Burrito Monitor</span>
               <span>Burrito AI</span>
+              <span>Burrito Studio</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="studio"
+        aria-labelledby="studio-heading"
+        className={styles.studioSection}
+      >
+        <div className="wrap1400">
+          <div className={styles.closingBand}>
+            <div>
+              <div className={styles.pageLabel}>Public beta</div>
+              <h2 id="studio-heading">Burrito Studio</h2>
+              <p>
+                Build and edit websites in a desktop browser. Preview your pages
+                on desktop, tablet, or phone, then publish a standalone site with
+                a shareable link. Burrito Cloud workspace publishing is available
+                by invitation.
+              </p>
+            </div>
+            <div className={styles.linkRow}>
+              <a className={styles.primaryLink} href={STUDIO_URL}>
+                Open the editor
+              </a>
+              <a className={styles.secondaryLink} href={STUDIO_EXAMPLE_URL}>
+                View published example
+              </a>
             </div>
           </div>
         </div>

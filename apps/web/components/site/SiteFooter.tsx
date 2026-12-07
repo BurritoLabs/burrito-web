@@ -51,6 +51,9 @@ export default function SiteFooter() {
                   {item.label}
                 </a>
               ))}
+              <Link href="/ecosystem#studio" className="footerLink">
+                Studio
+              </Link>
             </div>
 
             <div>
