@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@burritolabs/ui": "github:BurritoLabs/burrito-design-system#39e3914427310ab1c8412620b58b8512550cc165",
-    "next": "^15.5.22",
+    "next": "16.5.0",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
@@ -24,8 +24,8 @@
     "@emnapi/core": "1.11.3",
     "@emnapi/runtime": "1.11.3",
     "@eslint/js": "^10.0.1",
-    "@next/eslint-plugin-next": "^15.5.22",
-    "@opennextjs/cloudflare": "^1.20.2",
+    "@next/eslint-plugin-next": "16.5.0",
+    "@opennextjs/cloudflare": "1.20.20",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -35,7 +35,7 @@
     "tailwindcss": "^4",
     "typescript": "^5",
     "typescript-eslint": "^8.65.0",
-    "wrangler": "^4.114.0"
+    "wrangler": "4.148.0"
   },
   "overrides": {
     "@terra-money/react-base-components": "0",
